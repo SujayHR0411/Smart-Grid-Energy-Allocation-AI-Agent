@@ -1,0 +1,3 @@
+# Smart Grid Energy Allocation AI Agent Requirements
+# Built using Python's standard library. No external packages required.
+# Minimum Python version: 3.8+
